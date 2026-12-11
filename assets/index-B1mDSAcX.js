@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DJgA9xfd.js","assets/index-DdEkNAX9.js","assets/query-C7a7KXLS.js","assets/react-DJ0Z5Q4O.js","assets/supabase-BMPZS86S.js","assets/index-BYOLo5nJ.css"])))=>i.map(i=>d[i]);
+import{at as t,_ as e}from"./index-DdEkNAX9.js";import"./query-C7a7KXLS.js";import"./react-DJ0Z5Q4O.js";import"./supabase-BMPZS86S.js";const _=t("SignInWithApple",{web:()=>e(()=>import("./web-DJgA9xfd.js"),__vite__mapDeps([0,1,2,3,4,5])).then(i=>new i.SignInWithAppleWeb)});export{_ as SignInWithApple};
